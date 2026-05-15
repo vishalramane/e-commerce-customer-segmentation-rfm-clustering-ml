@@ -1,3 +1,8 @@
+![GitHub repo size](https://img.shields.io/github/repo-size/vishalramane/e-commerce-customer-segmentation-rfm-clustering-ml)
+![GitHub last commit](https://img.shields.io/github/last-commit/vishalramane/e-commerce-customer-segmentation-rfm-clustering-ml)
+![GitHub stars](https://img.shields.io/github/stars/vishalramane/e-commerce-customer-segmentation-rfm-clustering-ml?style=social)
+
+
 # 🛒 E-commerce Customer Segmentation & Prediction
 
 ## 📌 Overview
@@ -95,10 +100,15 @@ Best Model:
 
 ## 📊 Dashboards
 Power BI dashboards include:
-- Sales overview
-- Product & order analysis
-- Customer segmentation
-- Business insights
+
+
+| Executive Sales | Product Analysis |
+|-----------------|------------------|
+| ![1](images/1_Executive_Sales_Dashboard.png) | ![2](images/2_Product_and_Order_Analysis.png) |
+
+| RFM Segmentation | Strategy Insights |
+|------------------|------------------|
+| ![3](images/3_Customer_Segmentation_RFM_Analysis.png) | ![4](images/4_Actions_and_Strategy.png) |
 ---
 
 ## 🚀 Business Impact
@@ -109,11 +119,14 @@ Power BI dashboards include:
 ---
 
 ## 🛠 Tech Stack
-- Excel
-- SQL
-- Python
-- Power BI
-- Machine Learning
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
   
 ---
 ## 📌 Future Enhancements
